@@ -1,0 +1,69 @@
+body {
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+table {
+  width: 50%;
+  border-collapse: collapse;
+}
+tbody,
+td,
+tfoot,
+th,
+thead,
+tr {
+  border-width: 1px !important;
+}
+
+button {
+  background-color: #4c874c;
+  color: white;
+  outline: none;
+  border: none;
+  border-radius: 3px !important;
+  margin: 2px 2px !important;
+  padding: 4px 9px;
+}
+
+.textName {
+  background: linear-gradient(to right, rgb(0, 168, 253), rgb(19, 20, 20) 20%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.textbutton {
+  color: black;
+  font-size: 20px;
+  padding: 2px;
+  background-color: #03e9f4;
+  border: none;
+  -webkit-box-reflect: below 1px linear-gradient(transparent, #0005);
+  box-shadow:
+    0 0 5px #03e9f4,
+    0 0 15px #03e9f4,
+    0 0 25px #03e9f4,
+    0 0 100px #03e9f4;
+}
+input {
+  color: #4c874c;
+  caret-color: #4c874c;
+  outline: none;
+  border: 1px solid #4c874c;
+  border-radius: 3px;
+  padding: 4px 5px;
+}
+label,
+span {
+  color: #4c874c;
+  font-weight: 500;
+}
+p,
+h1,
+strong,
+h5,
+h2 {
+  color: #4c874c !important;
+}
+.userid-details > p {
+  margin: 15px;
+  color: #1c1c87 !important;
+}
